@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Torturi Premium Vmax Karting</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+   <style>
+       /* Setează fontul la Inter și fundalul întunecat */
+       body {
+           font-family: 'Inter', sans-serif;
+           background-color: #0d0d0d; /* Aproape negru, ca asfaltul */
+       }
+       /* Stil pentru accentele de viteză */
+       .karting-accent {
+           color: #ef4444; /* Roșu intens */
+       }
+       /* Stil pentru cardurile de torturi */
+       .cake-card {
+           background-color: #1a1a1a; /* Gri închis/carbune */
+           box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+           transition: transform 0.2s, box-shadow 0.2s;
+           border: 1px solid #333;
+       }
+       .cake-card:hover {
+           transform: translateY(-5px);
+           box-shadow: 0 20px 25px -5px rgba(239, 68, 68, 0.4), 0 8px 10px -6px rgba(239, 68, 68, 0.2);
+       }
+       /* Stil pentru linia de start/sosire (bandă dinamică) */
+       .finish-line-divider {
+           height: 4px;
+           background: repeating-linear-gradient(
+               90deg,
+               #fff,
+               #fff 10px,
+               #000 10px,
+               #000 20px
+           );
+           margin: 2rem 0;
+           border-radius: 2px;
+       }
+   </style>
+</head>
+<body class="text-white">
+
+   <div class="container mx-auto p-4 sm:p-8 max-w-4xl">
+       <!-- Antet și Stil Karting -->
+       <header class="text-center mb-10 p-6 rounded-xl border-b-4 border-karting-accent">
+           <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-2">
+               <span class="karting-accent">Torturi premium</span> pentru evenimentele Vmax Karting
+           </h1>
+           <h2 class="text-lg sm:text-xl font-medium text-gray-400">
+               Transformă orice cursă într-o <span class="karting-accent">sărbătoare dulce!</span> 🏁
+           </h2>
+       </header>
+
+       <!-- Linie de Start/Sosire Stilistică -->
+       <div class="finish-line-divider"></div>
+
+       <!-- Secțiunea Meniu (Grid responsiv) -->
+       <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+           <!-- 1. Diplomat - Tort Fructe Exotice -->
+           <div class="cake-card p-5 rounded-xl">
+               <div class="flex items-center mb-3">
+                   <span class="text-4xl mr-3">👑</span>
+                   <h3 class="text-2xl font-bold text-yellow-300">1. Diplomat</h3>
+               </div>
+               <!-- AICI SCHIMBI POZA - CAZ 1: Poza este în același folder cu HTML-ul (ex: Diplomat.jpg) -->
+               <!-- Schimbă 'https://placehold.co/...' cu calea pozei tale -->
+               <img src="Diplomat.jpg" alt="Ilustrație Tort Diplomat" class="w-full h-auto rounded-lg mb-4 object-cover">
+               <p class="text-sm text-gray-400 mb-4">Blat alb pufos, cremă ușoară Charlotte (Charlota) cu fructe proaspete și confiate (ananas, piersici). O alegere clasică, simplă și rafinată.</p>
+               <div class="text-right">
+                   <span class="text-lg font-extrabold karting-accent">140</span> <span class="text-sm text-gray-400">RON/kg</span>
+               </div>
+           </div>
+
+           <!-- 2. Tiramisu Classico - Desert cu Cafea -->
+           <div class="cake-card p-5 rounded-xl">
+               <div class="flex items-center mb-3">
+                   <span class="text-4xl mr-3">☕</span>
+                   <h3 class="text-2xl font-bold text-yellow-300">2. Tiramisu Classico</h3>
+               </div>
+               <!-- AICI SCHIMBI POZA - Folosește numele fișierului tău (ex: Tiramisu classico.jpg) -->
+               <img src="Tiramisu classico.jpg" alt="Ilustrație Tort Tiramisu" class="w-full h-auto rounded-lg mb-4 object-cover">
+               <p class="text-sm text-gray-400 mb-4">Strat generos de pișcoturi înmuiate în cafea espresso autentică și cremă aerată de Mascarpone. Energia perfectă pentru a menține ritmul.</p>
+               <div class="text-right">
+                   <span class="text-lg font-extrabold karting-accent">140</span> <span class="text-sm text-gray-400">RON/kg</span>
+               </div>
+           </div>
+
+           <!-- 3. Nocciola Mousse - Mousse de Ciocolata -->
+           <div class="cake-card p-5 rounded-xl">
+               <div class="flex items-center mb-3">
+                   <span class="text-4xl mr-3">🌰</span>
+                   <h3 class="text-2xl font-bold text-yellow-300">3. Nocciola Mousse</h3>
+               </div>
+               <!-- AICI SCHIMBI POZA - Dacă poza este online, folosește adresa URL completă (ex: Nocciola mousse.jpg) -->
+               <img src="Nocciola mousse.jpg" alt="Ilustrație Tort Nocciola Mousse" class="w-full h-auto rounded-lg mb-4 object-cover">
+               <p class="text-sm text-gray-400 mb-4">Blat umed de cacao, mousse bogat de ciocolată cu lapte, cu interior de caramel sărat și bucăți crocante de arahide. Un desert dens.</p>
+               <div class="text-right">
+                   <span class="text-lg font-extrabold karting-accent">150</span> <span class="text-sm text-gray-400">RON/kg</span>
+               </div>
+           </div>
+
+           <!-- 4. Mango Banana Mousse - Strat Fructe Galbene -->
+           <div class="cake-card p-5 rounded-xl">
+               <div class="flex items-center mb-3">
+                   <span class="text-4xl mr-3">🥭</span>
+                   <h3 class="text-2xl font-bold text-yellow-300">4. Mango Banana Mousse</h3>
+               </div>
+               <!-- AICI SCHIMBI POZA -->
+               <img src="mango banana mousse.jpg" alt="Ilustrație Tort Mango Banana Mousse" class="w-full h-auto rounded-lg mb-4 object-cover">
+               <p class="text-sm text-gray-400 mb-4">Blat fin de cacao, mousse exotic de mango și banane proaspete, completat de o inserție dulce de caramel cu nucă. Victorie tropicală!</p>
+               <div class="text-right">
+                   <span class="text-lg font-extrabold karting-accent">150</span> <span class="text-sm text-gray-400">RON/kg</span>
+               </div>
+           </div>
+
+           <!-- 5. Light Sugar Heaven - Mascarpone si Fructe -->
+           <div class="cake-card p-5 rounded-xl">
+               <div class="flex items-center mb-3">
+                   <span class="text-4xl mr-3">🫐</span>
+                   <h3 class="text-2xl font-bold text-yellow-300">5. Light Sugar Heaven</h3>
+               </div>
+               <!-- AICI SCHIMBI POZA -->
+               <img src="Light Sugar Heaven.jpg" alt="Ilustrație Tort Light Sugar Heaven" class="w-full h-auto rounded-lg mb-4 object-cover">
+               <p class="text-sm text-gray-400 mb-4">Tort conceput pentru echilibru. Blat de cacao, cremă fină de Mascarpone și o mulțime de fructe de pădure proaspete.</p>
+               <div class="text-right">
+                   <span class="text-lg font-extrabold karting-accent">160</span> <span class="text-sm text-gray-400">RON/kg</span>
+               </div>
+           </div>
+
+           <!-- 6. Kinder Bueno Delight - Tort cu Ciocolata -->
+           <div class="cake-card p-5 rounded-xl">
+               <div class="flex items-center mb-3">
+                   <span class="text-4xl mr-3">🍫</span>
+                   <h3 class="text-2xl font-bold text-yellow-300">6. Kinder Bueno Delight</h3>
+               </div>
+               <!-- AICI SCHIMBI POZA -->
+               <img src="Kinder Bueno delight.jpg" alt="Ilustrație Tort Kinder Bueno Delight" class="w-full h-auto rounded-lg mb-4 object-cover">
+               <p class="text-sm text-gray-400 mb-4">Blat umed de cacao, strat cremos de Mascarpone și frișcă naturală, vanilie, ciocolată cu lapte și bucăți de Kinder Bueno. Favoritul juniorilor.</p>
+               <div class="text-right">
+                   <span class="text-lg font-extrabold karting-accent">160</span> <span class="text-sm text-gray-400">RON/kg</span>
+               </div>
+           </div>
+
+       </section>
+       
+       <!-- Detalii și notă de eleganță -->
+       <footer class="mt-10 pt-6 border-t border-gray-700 text-center text-gray-500">
+           <p class="text-lg font-semibold karting-accent mb-2">🏆 Opțiuni de Personalizare Vmax 🏆</p>
+           <p class="text-sm">Toate torturile pot fi decorate tematic, incluzând steaguri în carouri, mesaje personalizate și culorile echipei, pentru a celebra fiecare victorie pe circuit.</p>
+           <p class="text-xs mt-4">*Imaginile sunt ilustrative, culorile și aspectul final pot varia.</p>
+       </footer>
+
+   </div>
+
+</body>
+</html>
